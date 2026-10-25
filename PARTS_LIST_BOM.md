@@ -27,12 +27,12 @@ Masses are honest first-pass estimates. Cost is ballpark USD for one prototype. 
 |---|------|------|-----|------|------|
 | C1 | 24S ~14 kWh Li-ion pack | high-discharge, in vented dry box | 1 | 58 kg | $9,000 |
 | C2 | Battery mgmt + contactors | cell monitor, precharge, kill | 1 | 3 kg | $700 |
-| C3 | **DIY triple-redundant flight ctrl** | 3× CubePilot Orange+ running ArduPilot/PX4 (open source), custom voting — built by us w/ AI, NOT bought proprietary | 3 | 0.8 kg | $300 ea |
+| C3 | **DIY triple-redundant flight ctrl** | 3× CubePilot Orange+ running ArduPilot/PX4 (open source), custom voting — built in-house, NOT bought proprietary | 3 | 0.8 kg | $300 ea |
 | C4 | GNSS + IMU redundancy set | 2× GPS, air data (open-source stack) | 1 | 0.8 kg | $1,400 |
 | C5 | Wiring, connectors (IP67) | wet-side sealed | — | 5 kg | $900 |
 | | **Energy+avionics subtotal** | | | **~68 kg** | **~$13,200** |
 
-> **Flight-control decision (Matt, 2026-07-14):** rejected the $18k proprietary Veronte. Software is free/open (ArduPilot flies millions of drones + full-size aircraft); we build our OWN triple-redundant controller from 3 cheap open boards + AI-written voting/tuning. Saves ~$16.8k. The redundancy (3 brains voting) is the part we KEEP — a single-controller hobby setup is fine for a $500 drone, fatal under a pilot. Part 103 needs zero certification, so we skip the cert-paperwork tax entirely. Real cost = ruthless TEST discipline (tether → ballast → manned), not license fees.
+> **Flight-control decision (Matt, 2026-07-14):** rejected the $18k proprietary Veronte. Software is free/open (ArduPilot flies millions of drones + full-size aircraft); we build our OWN triple-redundant controller from 3 cheap open boards + our own voting/tuning code. Saves ~$16.8k. The redundancy (3 brains voting) is the part we KEEP — a single-controller hobby setup is fine for a $500 drone, fatal under a pilot. Part 103 needs zero certification, so we skip the cert-paperwork tax entirely. Real cost = ruthless TEST discipline (tether → ballast → manned), not license fees.
 
 ## D. COCKPIT & CONTROLS
 | # | Part | Spec | Qty | Mass | Cost |
