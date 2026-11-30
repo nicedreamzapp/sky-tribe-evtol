@@ -3,6 +3,7 @@
 ## [🛩 Spin the 3D model in your browser →](https://nicedreamzwholesale.com/sky-tribe-viewer/)
 
 [![Sky Tribe P1, click to spin the 3D model](v2_side.png)](https://nicedreamzwholesale.com/sky-tribe-viewer/)
+
 *A single-seat electric flying machine that lands on water and takes off again. Designed and built in America, given away to everyone.*
 
 **In one sentence:** Sky Tribe is an open-source design for a one-person electric VTOL aircraft that floats, with an interactive 3D CAD viewer and runnable Node scripts that check its geometry, performance and cost.
