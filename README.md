@@ -1,11 +1,14 @@
 # Sky Tribe — Open Amphibious Personal eVTOL
+
+## [🛩 Spin the 3D model in your browser →](https://nicedreamzwholesale.com/sky-tribe-viewer/)
+
+[![Sky Tribe P1, click to spin the 3D model](v2_side.png)](https://nicedreamzwholesale.com/sky-tribe-viewer/)
 *A single-seat electric flying machine that lands on water and takes off again. Designed and built in America, given away to everyone.*
 
 **In one sentence:** Sky Tribe is an open-source design for a one-person electric VTOL aircraft that floats, with an interactive 3D CAD viewer and runnable Node scripts that check its geometry, performance and cost.
 
 **Stage:** design and analysis. Nothing has been built or flown yet; the first hardware step (M1, one motor on a thrust stand) is still ahead.
 
-![Sky Tribe P1 — side](v2_side.png)
 
 > **Mission:** This project is about freedom of movement, not force. Quiet electric flight. Fewer barriers between people and places. A machine that treats the ocean as a friend — never a weapon. We build it to unite, to explore, and to give people more free will in how they move through the world.
 
@@ -19,7 +22,7 @@ node geometry_audit.mjs     # 19 clearance checks, 0 FAIL, 0 WARN
 node performance_model.mjs  # hover, endurance and range for P1 and P2
 node project_cost.mjs       # parts, hidden costs, whole-program total
 ```
-Then open `sky_tribe_viewer.html` in a browser to spin the CAD.
+Then [spin the CAD in your browser](https://nicedreamzwholesale.com/sky-tribe-viewer/), or open `sky_tribe_viewer.html` locally.
 
 <a id="what-i-built"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/sky-tribe-evtol/9ac55742451fd72d082d5d7af3080925f84c3956/assets/readme/s01-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/sky-tribe-evtol/9ac55742451fd72d082d5d7af3080925f84c3956/assets/readme/s01-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/sky-tribe-evtol/9ac55742451fd72d082d5d7af3080925f84c3956/assets/readme/s01-banner.svg" width="100%" alt="01. What I built. A CAD viewer, audits and models you can run"></picture>
